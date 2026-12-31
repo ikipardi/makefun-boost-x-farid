@@ -1,0 +1,14 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+*secret*
+*token*
+# Local / OS
+.DS_Store
+node_modules/
+__pycache__/
+*.log
